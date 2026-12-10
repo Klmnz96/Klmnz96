@@ -16,6 +16,13 @@ Every screenshot opens the live site.
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <a href="https://klmnz96.github.io/Gambit/"><img src="assets/projects/gambit.jpg" alt="Gambit chess game in 3D: a knight is selected, its legal squares are marked and the trainer explains how it moves" width="100%"></a>
+      <p><b>Gambit</b><br>Browser chess with a built-in trainer that teaches beginners while they play. Click a piece and the trainer explains how it moves and marks every legal square. 2D and 3D board, two players on one device or four computer levels up to Stockfish.</p>
+      <p><a href="https://klmnz96.github.io/Gambit/">Live demo</a> &nbsp;|&nbsp; <a href="https://github.com/Klmnz96/Gambit">Code</a><br><sub>HTML, CSS, JavaScript, Three.js, Web Worker</sub></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://klmnz96.github.io/Aurum/"><img src="assets/projects/aurum.jpg" alt="Aurum website: dark hero with a rose gold skeleton watch"></a>
       <p><b>Aurum</b><br>Website for a fictional luxury watch brand with a working shopping cart.</p>
@@ -37,27 +44,6 @@ Every screenshot opens the live site.
       <a href="https://klmnz96.github.io/Pokedex/"><img src="assets/projects/pokedex.jpg" alt="Pokedex app: grid of Pokemon cards colored by type"></a>
       <p><b>Pokedex</b><br>Pokedex app that loads Pokemon data live from the PokeAPI.</p>
       <p><a href="https://klmnz96.github.io/Pokedex/">Live demo</a> &nbsp;|&nbsp; <a href="https://github.com/Klmnz96/Pokedex">Code</a><br><sub>JavaScript, REST API</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://klmnz96.github.io/Nissan-Skyline-Landingpage/"><img src="assets/projects/skyline.jpg" alt="Nissan Skyline landing page: 3D model of the car over a night highway video"></a>
-      <p><b>Nissan Skyline GT-R</b><br>Premium landing page with an interactive 3D car model and scroll animations.</p>
-      <p><a href="https://klmnz96.github.io/Nissan-Skyline-Landingpage/">Live demo</a> &nbsp;|&nbsp; <a href="https://github.com/Klmnz96/Nissan-Skyline-Landingpage">Code</a><br><sub>HTML, CSS, JavaScript, 3D</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://klmnz96.github.io/Weather-App/"><img src="assets/projects/weather.jpg" alt="Weather app in dark mode showing Vienna with an animated 3D cloud"></a>
-      <p><b>Weather App</b><br>Live weather data from the Open-Meteo API with 3D weather models and a saved light/dark mode.</p>
-      <p><a href="https://klmnz96.github.io/Weather-App/">Live demo</a> &nbsp;|&nbsp; <a href="https://github.com/Klmnz96/Weather-App">Code</a><br><sub>JavaScript, REST API, localStorage</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Klmnz96/Gambit"><img src="assets/projects/gambit.jpg" alt="Gambit chess app: a knight is selected, its legal squares are marked and the trainer explains how the knight moves"></a>
-    </td>
-    <td width="50%" valign="top">
-      <p><b>Gambit</b> &nbsp;<sub>in progress</sub><br>Browser chess with a built-in trainer that teaches beginners while they play. Select a piece and the trainer explains how it moves and marks every legal square. Two players on one device or against the computer.</p>
-      <p><a href="https://github.com/Klmnz96/Gambit">Code</a> &nbsp;|&nbsp; Live demo coming soon<br><sub>HTML, CSS, JavaScript</sub></p>
     </td>
   </tr>
 </table>
